@@ -17,18 +17,18 @@
 <h3 align="center">Contributor to:</h3>
 
 <table align="center">
-  <thead>
-    <tr>
-      <th width="233" height="36" align="center"><a href="https://chromium-review.googlesource.com/q/owner:antioblivionis@gmail.com+status:merged">Chromium</a></th>
-      <th width="233" height="36" align="center"><a href="https://codeberg.org/landley/toybox/commits/branch/master/search?q=author:antioblivionis@gmail.com">Toybox</a></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center" height="40">An open-source browser project</td>
-      <td align="center" height="40">All-in-one Linux command line</td>
-    </tr>
-  </tbody>
+  <tr>
+    <td width="466" height="104" align="center">
+      <strong><a href="https://chromium-review.googlesource.com/q/owner:antioblivionis@gmail.com+status:merged">Chromium</a></strong><br>
+      A widely used codebase, providing the vast majority of code for Google&nbsp;Chrome and many other browsers, including Microsoft&nbsp;Edge, Samsung&nbsp;Browser,&nbsp;and&nbsp;Opera.
+    </td>
+  </tr>
+  <tr>
+    <td height="62" align="center">
+      <strong><a href="https://codeberg.org/landley/toybox/commits/branch/master/search?q=author:antioblivionis@gmail.com">Toybox</a></strong><br>
+      Used for most of Android's command-&NoBreak;line&nbsp;tools.
+    </td>
+  </tr>
 </table>
 
 <p align="center">
