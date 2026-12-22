@@ -1,11 +1,39 @@
-### AntiOblivionis 毋遗忘
+<h1 align="center">AntiOblivionis · 毋遗忘</h1>
 
-<img align="right" width="420" src="https://github-stats-extended.vercel.app/api?username=antioblivionis&show_icons=true&icon_color=881144&text_color=881144&bg_color=ffffff&hide_title=true&include_all_commits=true" />
+<p align="center">
+  <a href="https://id.tgwgroup.ltd">Website</a> &nbsp;·&nbsp;
+  <a href="mailto:antioblivionis@gmail.com">Email</a> &nbsp;·&nbsp;
+  QQ&nbsp;319641317 &nbsp;·&nbsp;
+  <a href="https://tgwgroup.ltd/2025/10/19/support-me/">Support&nbsp;me</a>
+</p>
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J1F02AL174)
-- 🌏Website：https://id.tgwgroup.ltd
-- 📧Email：antioblivionis@gmail.com
-- 🐧QQ：319641317
-- 💝Support Me：https://tgwgroup.ltd/2025/10/19/support-me/
-- 🔑OpenPGP Signature：
-- 103E 365F 434B E9B3 3008 F4AB 4C43 8695 B3AF 36ED
+<h3 align="center">Contributor to:</h3>
+
+<table align="center">
+  <tr>
+    <td width="233" align="center" valign="top">
+      <strong><a href="https://chromium-review.googlesource.com/q/owner:antioblivionis@gmail.com+status:merged">Chromium</a></strong><br>
+      Skipped unused memory metrics in Android WebView.
+    </td>
+    <td width="233" align="center" valign="top">
+      <strong><a href="https://codeberg.org/landley/toybox/commits/branch/master/search?q=author:antioblivionis@gmail.com">Toybox</a></strong><br>
+      Stopped <code>pkill</code> from treating signals as search patterns.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=antioblivionis&amp;show_icons=true&amp;icon_color=F08CAE&amp;text_color=E6EDF3&amp;bg_color=00000000&amp;hide_title=true&amp;include_all_commits=true&amp;ring_color=F08CAE&amp;border_color=3D444D">
+    <img width="467" alt="AntiOblivionis’s GitHub stats" src="https://github-stats-extended.vercel.app/api?username=antioblivionis&amp;show_icons=true&amp;icon_color=881144&amp;text_color=881144&amp;bg_color=ffffff&amp;hide_title=true&amp;include_all_commits=true">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/J1F02AL174"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
+</p>
+
+<p align="center">
+  <sub>OpenPGP fingerprint</sub><br>
+  <sub><code>103E 365F 434B E9B3 3008 F4AB 4C43 8695 B3AF 36ED</code></sub>
+</p>
