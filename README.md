@@ -6,6 +6,10 @@
   <a href="https://id.tgwgroup.ltd/#qq-link">🐧&nbsp;QQ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tgwgroup.ltd/2025/10/19/support-me/">💝&nbsp;Support&nbsp;me</a>
 </h3>
 
+<p align="center">
+  <a href="https://ko-fi.com/J1F02AL174"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
+</p>
+
 <h3 align="center">
   🔑 OpenPGP fingerprint<br>
   <code>103E&nbsp;365F&nbsp;434B&nbsp;E9B3&nbsp;3008 F4AB&nbsp;4C43&nbsp;8695&nbsp;B3AF&nbsp;36ED</code>
@@ -31,8 +35,4 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=antioblivionis&amp;show_icons=true&amp;icon_color=F08CAE&amp;text_color=E6EDF3&amp;bg_color=00000000&amp;hide_title=true&amp;include_all_commits=true&amp;ring_color=F08CAE&amp;border_color=3D444D">
     <img width="467" alt="AntiOblivionis’s GitHub stats" src="https://github-stats-extended.vercel.app/api?username=antioblivionis&amp;show_icons=true&amp;icon_color=881144&amp;text_color=881144&amp;bg_color=ffffff&amp;hide_title=true&amp;include_all_commits=true">
   </picture>
-</p>
-
-<p align="center">
-  <a href="https://ko-fi.com/J1F02AL174"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
 </p>
