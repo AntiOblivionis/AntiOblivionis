@@ -11,7 +11,7 @@
 
 <h3 align="center">
   <p>🔑 OpenPGP fingerprint</p>
-  <code><samp>103E&nbsp;365F&nbsp;434B&nbsp;E9B3&nbsp;3008 F4AB&nbsp;4C43&nbsp;8695&nbsp;B3AF&nbsp;36ED</samp></code>
+  <samp><div>103E&nbsp;365F&nbsp;434B&nbsp;E9B3&nbsp;3008 F4AB&nbsp;4C43&nbsp;8695&nbsp;B3AF&nbsp;36ED</div></samp>
 </h3>
 
 <h3 align="center">Contributor to:</h3>
