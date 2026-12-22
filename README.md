@@ -1,9 +1,8 @@
-<h1 align="center">AntiOblivionis · 毋遗忘</h1>
+<h1 align="center">AntiOblivionis 毋&NoBreak;遗&NoBreak;忘</h1>
 
 <h3 align="center">
-  <a href="https://id.tgwgroup.ltd">🌏&nbsp;Website</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:antioblivionis@gmail.com">📧&nbsp;Email</a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://id.tgwgroup.ltd/#qq-link">🐧&nbsp;QQ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tgwgroup.ltd/2025/10/19/support-me/">💝&nbsp;Support&nbsp;me</a>
+  <a href="https://id.tgwgroup.ltd">🌏&nbsp;Website</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:antioblivionis@gmail.com">📧&nbsp;Email</a>&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;<a href="https://id.tgwgroup.ltd/#qq-link">🐧&nbsp;QQ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tgwgroup.ltd/2025/10/19/support-me/">💝&nbsp;Support&nbsp;me</a>
 </h3>
 
 <p align="center">
@@ -12,7 +11,7 @@
 
 <h3 align="center">
   <p>🔑 OpenPGP fingerprint</p>
-  <code>103E&nbsp;365F&nbsp;434B&nbsp;E9B3&nbsp;3008 F4AB&nbsp;4C43&nbsp;8695&nbsp;B3AF&nbsp;36ED</code>
+  <code><samp>103E&nbsp;365F&nbsp;434B&nbsp;E9B3&nbsp;3008 F4AB&nbsp;4C43&nbsp;8695&nbsp;B3AF&nbsp;36ED</samp></code>
 </h3>
 
 <h3 align="center">Contributor to:</h3>
