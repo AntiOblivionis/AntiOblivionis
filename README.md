@@ -1,11 +1,15 @@
 <h1 align="center">AntiOblivionis · 毋遗忘</h1>
 
 <p align="center">
-  <a href="https://id.tgwgroup.ltd">Website</a> &nbsp;·&nbsp;
-  <a href="mailto:antioblivionis@gmail.com">Email</a> &nbsp;·&nbsp;
-  QQ&nbsp;319641317 &nbsp;·&nbsp;
-  <a href="https://tgwgroup.ltd/2025/10/19/support-me/">Support&nbsp;me</a>
+  <a href="https://id.tgwgroup.ltd">🌏&nbsp;Website</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:antioblivionis@gmail.com">📧&nbsp;Email</a>
+  &nbsp;&nbsp;
+  <a href="https://id.tgwgroup.ltd/#qq-link">🐧&nbsp;QQ&nbsp;319641317</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tgwgroup.ltd/2025/10/19/support-me/">💝&nbsp;Support&nbsp;me</a>
 </p>
+
+<h3 align="center">
+  🔑 OpenPGP fingerprint<br>
+  <code>103E&nbsp;365F&nbsp;434B&nbsp;E9B3&nbsp;3008 F4AB&nbsp;4C43&nbsp;8695&nbsp;B3AF&nbsp;36ED</code>
+</h3>
 
 <h3 align="center">Contributor to:</h3>
 
@@ -31,9 +35,4 @@
 
 <p align="center">
   <a href="https://ko-fi.com/J1F02AL174"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
-</p>
-
-<p align="center">
-  <sub>OpenPGP fingerprint</sub><br>
-  <sub><code>103E 365F 434B E9B3 3008 F4AB 4C43 8695 B3AF 36ED</code></sub>
 </p>
