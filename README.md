@@ -1,10 +1,10 @@
-<h1 align="center">AntiOblivionis · 毋遗忘</h1>
+<h3 align="center">AntiOblivionis &nbsp;·&nbsp; 毋遗忘</h3>
 
-<h2 align="center">
-  <a href="https://id.tgwgroup.ltd">🌏&nbsp;Website</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:antioblivionis@gmail.com">📧&nbsp;Email</a>
-  &nbsp;&nbsp;
-  <a href="https://id.tgwgroup.ltd/#qq-link">🐧&nbsp;QQ</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tgwgroup.ltd/2025/10/19/support-me/">💝&nbsp;Support&nbsp;me</a>
-</h2>
+<h3 align="center">
+  <a href="https://id.tgwgroup.ltd">🌏&nbsp;Website</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:antioblivionis@gmail.com">📧&nbsp;Email</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://id.tgwgroup.ltd/#qq-link">🐧&nbsp;QQ</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tgwgroup.ltd/2025/10/19/support-me/">💝&nbsp;Support&nbsp;me</a>
+</h3>
 
 <h3 align="center">
   🔑 OpenPGP fingerprint<br>
