@@ -1,10 +1,10 @@
 <h1 align="center">AntiOblivionis · 毋遗忘</h1>
 
-<p align="center">
+<h2 align="center">
   <a href="https://id.tgwgroup.ltd">🌏&nbsp;Website</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:antioblivionis@gmail.com">📧&nbsp;Email</a>
   &nbsp;&nbsp;
-  <a href="https://id.tgwgroup.ltd/#qq-link">🐧&nbsp;QQ&nbsp;319641317</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tgwgroup.ltd/2025/10/19/support-me/">💝&nbsp;Support&nbsp;me</a>
-</p>
+  <a href="https://id.tgwgroup.ltd/#qq-link">🐧&nbsp;QQ</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tgwgroup.ltd/2025/10/19/support-me/">💝&nbsp;Support&nbsp;me</a>
+</h2>
 
 <h3 align="center">
   🔑 OpenPGP fingerprint<br>
@@ -17,11 +17,11 @@
   <tr>
     <td width="233" align="center" valign="top">
       <strong><a href="https://chromium-review.googlesource.com/q/owner:antioblivionis@gmail.com+status:merged">Chromium</a></strong><br>
-      Skipped unused memory metrics in Android WebView.
+      An open-source browser project
     </td>
     <td width="233" align="center" valign="top">
       <strong><a href="https://codeberg.org/landley/toybox/commits/branch/master/search?q=author:antioblivionis@gmail.com">Toybox</a></strong><br>
-      Stopped <code>pkill</code> from treating signals as search patterns.
+      All-in-one Linux command line
     </td>
   </tr>
 </table>
